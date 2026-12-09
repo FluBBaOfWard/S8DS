@@ -6,7 +6,6 @@
 #include "Shared/FileHelper.h"
 #include "Shared/AsmExtra.h"
 #include "Gui.h"
-#include "ym2413.h"
 #include "FileHandling.h"
 #include "EmuFont.h"
 #include "Cart.h"
@@ -14,6 +13,7 @@
 #include "Gfx.h"
 #include "io.h"
 #include "Sound.h"
+//#include "ym2413.h"
 
 static void checkTimeOut(void);
 static void setupGraphics(void);
@@ -54,6 +54,7 @@ static void myVblank(void) {
 //---------------------------------------------------------------------------------
 int main(int argc, char **argv) {
 //---------------------------------------------------------------------------------
+//	defaultExceptionHandler();
 	if (argc > 1) {
 		enableExit = true;
 	}

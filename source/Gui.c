@@ -23,7 +23,7 @@
 #include "AY38910/Version.h"
 #include "SCC/Version.h"
 
-#define EMUVERSION "V1.1.9 2026-08-17"
+#define EMUVERSION "V1.1.9 2026-12-09"
 
 static void resetConsole(void);
 
@@ -773,6 +773,7 @@ const char *getRefreshChgText() {
 
 void spriteSet() {
 	SPRS ^= 1;
+	VDP0SetSprScan(SPRS);
 }
 const char *getSpriteText() {
 	return autoTxt[SPRS & 1];
